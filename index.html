@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weight Loss Project</title>
+    <style>
+        :root { --pink: #ffcad4; --soft: #fde2e4; --text: #5d576b; --heart: #ff8fa3; }
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+        body { margin: 0; font-family: sans-serif; color: var(--text); background: #fff; text-align: center; overflow-x: hidden; }
+        
+        .bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+        .s { position: absolute; background-image: url('strawberry'); background-size: contain; background-repeat: no-repeat; opacity: 0.3; }
+        .s1 { width: 80px; height: 80px; top: 15%; left: 5%; transform: rotate(-15deg); }
+        .s2 { width: 120px; height: 120px; top: 25%; left: 85%; transform: rotate(20deg); }
+
+        nav { position: fixed; top: 0; width: 100%; background: rgba(255, 255, 255, 0.95); padding: 15px; border-bottom: 1px solid var(--soft); z-index: 100; display: flex; justify-content: center; gap: 15px; }
+        nav a { text-decoration: none; color: var(--text); font-size: 11px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; }
+
+        section { min-height: 100vh; padding: 100px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        #hero { background: radial-gradient(circle, #fff, var(--soft)); }
+        
+        h1 { font-size: 3rem; margin: 0; font-weight: 300; text-transform: lowercase; }
+        h2 { font-size: 2.2rem; margin-bottom: 40px; color: var(--heart); }
+
+        .btn { display: inline-block; background: var(--pink); color: white; padding: 18px 50px; border-radius: 50px; text-decoration: none; font-weight: bold; margin-top: 25px; transition: 0.3s; cursor: pointer; box-shadow: 0 10px 20px rgba(255, 202, 212, 0.4); }
+        .btn:hover { transform: translateY(-3px); }
+
+        /* Сетка */
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; width: 100%; max-width: 900px; margin-top: 20px; }
+        .grid-item { background: #fff; padding: 20px; border-radius: 25px; border: 2px solid var(--soft); text-align: left; display: flex; align-items: center; gap: 15px; transition: 0.3s; text-decoration: none; color: inherit; }
+        .grid-item:hover { transform: scale(1.02); border-color: var(--pink); box-shadow: 0 10px 20px rgba(255, 143, 163, 0.1); }
+        .heart-icon { color: var(--heart); font-size: 20px; }
+        .grid-text b { display: block; color: var(--heart); font-size: 1.1rem; margin-bottom: 2px; }
+        .grid-text span { font-size: 0.9rem; opacity: 0.8; }
+
+        .tips-container { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; max-width: 1000px; }
+        .card { background: white; padding: 25px; border-radius: 30px; width: 280px; border: 1px solid var(--soft); min-height: 120px; display: flex; align-items: center; justify-content: center; font-weight: 500; line-height: 1.4; }
+
+        .plan-step { background: var(--soft); padding: 20px; border-radius: 25px; width: 100%; max-width: 500px; margin: 10px 0; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="bg"><div class="s s1"></div><div class="s s2"></div></div>
+
+    <nav>
+        <a href="#hero">Главная</a>
+        <a href="#plan">План</a>
+        <a href="#tips">Лайфхаки</a>
+        <a href="#grid">Сетка</a>
+    </nav>
+
+    <section id="hero">
+        <h1>weight loss project</h1>
+        <p>Твой путь к телу мечты начинается здесь</p>
+        <a href="#plan" class="btn">НАЧАТЬ</a>
+    </section>
+
+    <section id="grid">
+        <h2>Наша сетка</h2>
+        <div class="grid-container">
+            <a href="https://t.me/weightlossch" target="_blank" class="grid-item">
+                <span class="heart-icon">❤</span>
+                <div class="grid-text"><b>Основной канал</b><span>Диеты и тренировки</span></div>
+            </a>
+            <a href="https://t.me/weightlosschbio" target="_blank" class="grid-item">
+                <span class="heart-icon">❤</span>
+                <div class="grid-text"><b>Переходник</b><span>Все важные ссылки</span></div>
+            </a>
+            <a href="https://t.me/weightlosschbot" target="_blank" class="grid-item">
+                <span class="heart-icon">❤</span>
+                <div class="grid-text"><b>Наш бот</b><span>Присылай отзывы сюда</span></div>
+            </a>
+            <a href="https://t.me/+Emd_AWxFB1FhNzgy" target="_blank" class="grid-item">
+                <span class="heart-icon">❤</span>
+                <div class="grid-text"><b>Чат</b><span>Общение и поддержка</span></div>
+            </a>
+            <a href="https://t.me/Iilslat" target="_blank" class="grid-item">
+                <span class="heart-icon">❤</span>
+                <div class="grid-text"><b>Владелец</b><span>Вопросы и реклама</span></div>
+            </a>
+            <a href="https://t.me/saparasha" target="_blank" class="grid-item">
+                <span class="heart-icon">❤</span>
+                <div class="grid-text"><b>Saparasha</b><span>Наш второй проект</span></div>
+            </a>
+        </div>
+    </section>
+
+    <section id="plan">
+        <h2>План на неделю</h2>
+        <div class="plan-step">🥗 День 1-2: Настройка питания</div>
+        <div class="plan-step">🏃‍♀️ День 3-5: Увеличение активности</div>
+        <div class="plan-step">✨ День 6-7: Закрепление результата</div>
+    </section>
+
+    <section id="tips">
+        <h2>Лайфхаки</h2>
+        <div class="tips-container">
+            <div class="card">Пей стакан теплой воды натощак.</div>
+            <div class="card">Тщательно пережевывай пищу.</div>
+            <div class="card">Замени сладости на фрукты.</div>
+            <div class="card">Больше ходи пешком.</div>
+            <div class="card">Ложись спать вовремя.</div>
+            <div class="card">Не пропускай завтрак.</div>
+        </div>
+    </section>
+
+</body>
+</html>
